@@ -11,3 +11,5 @@ Welcome to the ''game night :D'' wiki! This is the hub for updates and notes.
 * [[v1.3.2]]
 * [[v1.4]]
 * [[v2.0]]
+* [[v2.1]]
+* [[v2.1.1]]
