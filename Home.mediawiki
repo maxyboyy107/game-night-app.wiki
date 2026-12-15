@@ -1,6 +1,6 @@
 Welcome to the ''game night :D'' wiki! This is the hub for updates and notes.
 
-* [[v1.0]]
+* [[v1.0]] - Initial launch on Replit.
 * [[v1.0.0.1]]
 * [[v1.0.0.2]]
 * [[v1.0.1]]
@@ -9,8 +9,8 @@ Welcome to the ''game night :D'' wiki! This is the hub for updates and notes.
 * [[v1.3]]
 * [[v1.3.1]]
 * [[v1.3.2]]
-* [[v1.4]]
-* [[v2.0]]
+* [[v1.4]] - Launch on Github repo
+* [[v2.0]] - Local Game Nights
 * [[v2.1]]
 * [[v2.1.1]]
 * [[v2.1.2]]
@@ -18,3 +18,8 @@ Welcome to the ''game night :D'' wiki! This is the hub for updates and notes.
 * [[v2.1.4]]
 * [[v2.2]]
 * [[v2.2.1]]
+* [[v2.2.2]]
+* [[v2.3]]
+* [[v2.3.1]]
+* [[v2.3.2]]
+* [[v2.4]] - Advertisement and Launch to Public
