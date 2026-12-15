@@ -1,0 +1,12 @@
+**v2.3.2** was released on December 14, 2026, and fixed bugs while adding small features.
+
+# New Features
+* _Tonight's Quick Pick_ changes every day.
+* Your username shows on the top header.
+
+# Fixes
+* Fixed every category from being there; now it shows in proper taxonomy and navigation.
+* Usernames now save across all devices
+
+# Gallery
+<img width="600" height="972" alt="image" src="https://github.com/user-attachments/assets/a39eee1a-373c-419b-ab71-37fc3c3e7dab" /> <img width="586" height="1007" alt="image" src="https://github.com/user-attachments/assets/9304625b-81ca-48b0-9202-d9c0bd4239e2" />
